@@ -12,6 +12,8 @@ Open-source Windows desktop research tool for multi-timeframe systematic trading
 - Native Win32 interface, tray behavior and DPAPI-encrypted credential storage.
 - Experimental one-position isolated-margin BTC-USDT-SWAP live adapter, with order IDs, fill reconciliation and attached stop requests. Actual exchange behavior is unverified. Live multi-position parity is not implemented.
 
+Download the unsigned Windows x64 installer and its SHA-256 checksum from the [V2.1 pre-release](https://github.com/a920265362/BanGodQuant/releases/tag/v2.1.0-live-pilot).
+
 ## Build (Windows x64, Go 1.23+)
 
 ```powershell
@@ -21,6 +23,6 @@ go build -trimpath -ldflags '-s -w -H windowsgui' -o cmd/setup/payload/BanGodQua
 go build -trimpath -ldflags '-s -w -H windowsgui' -o BanGodQuant_Win64_Setup.exe ./cmd/setup
 ```
 
-The installer requires no Python runtime. The independent research backtester in `research/` needs Python dependencies. Windows CI is configured but not yet executed. Review [audit](docs/AUDIT.md), [security](SECURITY.md), and [contribution](CONTRIBUTING.md) notes. Do not share real API credentials or private logs.
+The installer requires no Python runtime. The independent research backtester in `research/` needs Python dependencies. [Windows CI](https://github.com/a920265362/BanGodQuant/actions/runs/47082072449) passed all 37 core tests and built the application and installer. Review [audit](docs/AUDIT.md), [security](SECURITY.md), and [contribution](CONTRIBUTING.md) notes. Do not share real API credentials or private logs.
 
 This is an independent educational project, not affiliated with any exchange or trader. MIT license. No investment advice or guarantee; leveraged trading can cause total loss of capital.

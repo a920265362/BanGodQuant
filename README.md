@@ -25,7 +25,7 @@
 
 ## 快速开始
 
-1. 从项目发布页（建立仓库后发布）下载 Windows x64 安装器；核对 SHA-256。不要从陌生镜像下载。
+1. 从 [V2.1 预发布页](https://github.com/a920265362/BanGodQuant/releases/tag/v2.1.0-live-pilot) 下载 Windows x64 安装器和 SHA-256 校验文件，核对后再安装。不要从陌生镜像下载。
 2. 退出旧版程序（托盘菜单），双击安装。安装包无数字签名；不要关闭系统安全保护。
 3. 选择正确的 OKX 区域及网络设置，等待行情、历史 K 线和交易规格就绪。
 4. 优先使用无需私有 API 的本地模拟功能。实盘接口为研究用途，不建议未经联调直接运行。
@@ -43,7 +43,7 @@ go build -trimpath -ldflags '-s -w -H windowsgui' -o cmd/setup/payload/BanGodQua
 go build -trimpath -ldflags '-s -w -H windowsgui' -o BanGodQuant_Win64_Setup.exe ./cmd/setup
 ```
 
-GitHub Actions 配置会在 Windows runner 上编译和运行核心测试、上传构建产物；不等同于 GUI 实机或真实订单验收。当前云端流程尚未运行。
+GitHub Actions 配置会在 Windows runner 上编译和运行核心测试、上传构建产物；不等同于 GUI 实机或真实订单验收。[首次 Windows CI 记录](https://github.com/a920265362/BanGodQuant/actions/runs/47082072449) 显示 37 个核心测试通过，主程序和安装器均编译成功。
 
 ## 源码结构
 
