@@ -1,0 +1,76 @@
+=== RUN   TestReadAccountSignedDemo
+--- PASS: TestReadAccountSignedDemo (0.00s)
+=== RUN   TestAccountErrorNoSecrets
+--- PASS: TestAccountErrorNoSecrets (0.00s)
+=== RUN   TestCacheRoundtrip
+--- PASS: TestCacheRoundtrip (0.01s)
+=== RUN   TestAuxQuote
+--- PASS: TestAuxQuote (0.00s)
+=== RUN   TestParity
+--- PASS: TestParity (0.01s)
+=== RUN   TestLongShortAccounting
+--- PASS: TestLongShortAccounting (0.00s)
+=== RUN   TestLeverage
+--- PASS: TestLeverage (0.00s)
+=== RUN   TestDuplicatesConflict
+--- PASS: TestDuplicatesConflict (0.00s)
+=== RUN   TestRiskCap
+--- PASS: TestRiskCap (0.00s)
+=== RUN   TestNoHistoricOrDuplicate
+--- PASS: TestNoHistoricOrDuplicate (0.00s)
+=== RUN   TestMissedBar
+--- PASS: TestMissedBar (0.00s)
+=== RUN   TestDelayedBar
+--- PASS: TestDelayedBar (0.00s)
+=== RUN   TestExitRule
+--- PASS: TestExitRule (0.00s)
+=== RUN   TestPersistence
+--- PASS: TestPersistence (0.00s)
+=== RUN   TestCorruptState
+--- PASS: TestCorruptState (0.00s)
+=== RUN   TestValidation
+--- PASS: TestValidation (0.00s)
+=== RUN   TestTicker
+--- PASS: TestTicker (0.00s)
+=== RUN   TestStaleTicker
+--- PASS: TestStaleTicker (0.00s)
+=== RUN   TestClosedBarsOnly
+--- PASS: TestClosedBarsOnly (0.00s)
+=== RUN   TestSmallAccountRound
+--- PASS: TestSmallAccountRound (0.00s)
+=== RUN   TestSpotNoShort
+--- PASS: TestSpotNoShort (0.00s)
+=== RUN   TestSpecRequiredAndMin
+--- PASS: TestSpecRequiredAndMin (0.00s)
+=== RUN   TestInstrumentEndpoint
+--- PASS: TestInstrumentEndpoint (0.00s)
+=== RUN   TestMissedExitProtection
+--- PASS: TestMissedExitProtection (0.00s)
+=== RUN   TestLiveSmallCapital
+--- PASS: TestLiveSmallCapital (0.00s)
+=== RUN   TestLiveRejectInsufficient
+--- PASS: TestLiveRejectInsufficient (0.00s)
+=== RUN   TestLiveDemoKeyRejected
+--- PASS: TestLiveDemoKeyRejected (0.00s)
+=== RUN   TestLiveOrderSignatureAndStop
+--- PASS: TestLiveOrderSignatureAndStop (0.00s)
+=== RUN   TestLiveNoRetryAndRejectSubcode
+--- PASS: TestLiveNoRetryAndRejectSubcode (0.00s)
+=== RUN   TestLiveCloseDoesNotReverse
+--- PASS: TestLiveCloseDoesNotReverse (0.00s)
+=== RUN   TestLiveStopAndFillReconciliation
+--- PASS: TestLiveStopAndFillReconciliation (0.00s)
+=== RUN   TestProxyModes
+--- PASS: TestProxyModes (0.00s)
+=== RUN   TestEndpointAllowlist
+--- PASS: TestEndpointAllowlist (0.00s)
+=== RUN   TestProxyActuallyUsed
+--- PASS: TestProxyActuallyUsed (0.00s)
+=== RUN   TestNetworkErrorReadable
+--- PASS: TestNetworkErrorReadable (0.00s)
+=== RUN   TestAccountPreflight
+--- PASS: TestAccountPreflight (0.00s)
+=== RUN   TestPrivateReadBlocksOrders
+--- PASS: TestPrivateReadBlocksOrders (0.00s)
+PASS
+ok  	bangod/core	0.042s

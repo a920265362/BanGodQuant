@@ -1,0 +1,26 @@
+# Build products
+*.exe
+*.zip
+/dist/
+/cmd/setup/payload/*
+!/cmd/setup/payload/.gitkeep
+# Local credentials, account data, history and logs
+*.dpapi
+.env
+.env.*
+*.pem
+*.key
+*.log
+*state.json
+*journal.json
+*cache.json
+*account.json
+*settings.json
+*config.json
+*.sqlite*
+*.db
+/v9a_results*/
+/research/v9a_results*/
+*.csv
+__pycache__/
+.venv/
