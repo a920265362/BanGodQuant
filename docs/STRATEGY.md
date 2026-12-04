@@ -23,4 +23,4 @@ python -m pip install -r research/requirements.txt
 python research/banmuxia_v9a_backtest.py --csv BTCUSDT_4h.csv --start 2021-12-03 --end 2026-12-02
 ```
 
-CSV 至少包含 timestamp/date/time 等时间列及 open,high,low,close；需要覆盖正式区间前的预热数据。也可省略 --csv 让研究程序获取 Bybit 数据。数据获取失败必须停止，不允许跨断档计算。该脚本是独立研究实现，不是 V2.1 实盘回放器；完整五年运行尚未确认。
+CSV 至少包含 timestamp/date/time 等时间列及 open,high,low,close；需要覆盖正式区间前的预热数据。也可省略 --csv 让研究程序获取 Bybit 数据。数据获取失败必须停止，不允许跨断档计算。该脚本用于多仓策略研究。已用上述日期和 300 天预热完成连续五年复算，净值图与各方案结果见[项目首页的五年回测](../README.md#五年回测)。V2.1 的 OKX 实盘接口采用单仓规则。
